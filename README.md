@@ -1,16 +1,65 @@
-# membership_gym
+# 🏋️ MEMBERSHIP GYM SYSTEM
 
-A new Flutter project.
+Sistem manajemen gym lengkap dengan mobile app, admin web, dan backend API.
 
-## Getting Started
+## 📚 Dokumentasi Lengkap
 
-This project is a starting point for a Flutter application.
+**Baca dokumentasi lengkap di:** [`DOKUMENTASI.md`](./DOKUMENTASI.md)
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Quick Start
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### 1. Setup Database
+```bash
+# Jalankan Laragon (MySQL + Apache)
+# Buka phpMyAdmin dan import: api/database/membership_gym.sql
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 2. Jalankan Backend
+```bash
+cd api
+npm install
+npm start
+```
+
+### 3. Buka Admin Web
+```
+Buka file: admin_web/index.html di browser
+Login: admin@gym.com / admin123
+```
+
+### 4. Jalankan Mobile App
+```bash
+flutter pub get
+flutter run
+```
+
+## 🔧 Konfigurasi
+
+**✅ Saat ini sudah dikonfigurasi untuk localhost**
+
+- Backend API: `http://localhost:3000`
+- Flutter App: localhost mode aktif
+- Admin Web: localhost mode aktif
+
+## 📱 Komponen
+
+| Komponen | Teknologi | Port |
+|----------|-----------|------|
+| Backend API | Node.js + Express | 3000 |
+| Admin Web | HTML/CSS/JS | - |
+| Mobile App | Flutter | - |
+| Database | MySQL (Laragon) | 3306 |
+
+## 📖 Lihat DOKUMENTASI.md untuk:
+
+- ✅ Instalasi lengkap
+- ✅ Konfigurasi detail
+- ✅ Troubleshooting
+- ✅ Deployment ke hosting
+- ✅ Payment gateway setup
+- ✅ Build APK Android
+
+---
+
+**Developer:** Iwan Syaputra  
+**Email:** iwantugaskuliah@gmail.com
